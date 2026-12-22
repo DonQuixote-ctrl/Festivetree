@@ -7,6 +7,16 @@
     margin: 16px auto;
 }
  
+body {
+    background: #0d1b2e;
+    color: white;
+    text-align: center;
+    font-family: cursive;
+    font-size: min(18px);
+    padding: 16px;
+    min-height: 100vh;
+}
+
 #treeImage {
     display: block;
     width: 300px;
