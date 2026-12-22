@@ -46,7 +46,7 @@ body {
 #picker {
     display: flex;
     flex-wrap: wrap;
-    gap: 36px;
+    gap: 3px;
 }
 #picker input {
     position: absolute;
