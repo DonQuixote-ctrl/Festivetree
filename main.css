@@ -8,8 +8,8 @@
 }
  
 body {
-    background: #0d1b2e;
-    color: white;
+    background: #13253d;
+    color: rgb(255, 255, 255);
     text-align: center;
     font-family: cursive;
     font-size: min(18px);
@@ -62,6 +62,6 @@ body {
     cursor: pointer;
 }
 #picker input:checked + img {
-    border-color: green;
+    border-color: rgb(223, 228, 62);
     background: #e5f3e9;
 }
